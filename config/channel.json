@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Dead by Daylight Cheat",
+  "vendor": "Behaviour Interactive",
+  "build": "9.2.0",
+  "archive": {
+    "name": "DBD_external_9.2.0.exe",
+    "size": "38 mb",
+    "password": "0xqTQAB003",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
