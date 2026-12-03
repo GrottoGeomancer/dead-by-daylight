@@ -1,0 +1,16 @@
+# packing notes
+
+01 tag 9.2.0 62f1
+02 cut 9.2.0 5cdc
+03 patch 9.2.0 13a1
+04 upload 9.2.0 7482
+05 stage 9.2.0 76d2
+06 verify 9.2.0 94d8
+07 mirror 9.2.0 4f3a
+08 tag 9.2.0 8a05
+09 cut 9.2.0 b0fa
+10 patch 9.2.0 df64
+11 upload 9.2.0 a9b1
+12 stage 9.2.0 353c
+13 verify 9.2.0 cce8
+14 mirror 9.2.0 b2e8
